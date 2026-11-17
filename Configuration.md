@@ -1,3 +1,3 @@
-*   [Basic configuration](Basic-configuration) — plugin options, gestures, and configuration examples
-*   [Dispatchers](Dispatchers) — commands for controlling the overview, navigation, and windows
-*   [Keybind submap](Keybind-submap) — customize input handling while the overview is open
+*   [Basic configuration](Basic-configuration) — grid options, looks, gestures
+*   [Dispatchers](Dispatchers) — overview, zoom/views, navigate, window
+*   [Keybind submap](Keybind-submap) — optional: replace built-in overview keys
