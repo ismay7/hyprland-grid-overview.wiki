@@ -77,7 +77,7 @@ With `grid = true`, workspace `R*10+C` sits in row `R`, column `C`. Empty plus-w
 | special\_tray\_icons | bool | app icons on card bottoms | `true` |
 | special\_tray\_blur | bool | blur behind the tray dock | `true` |
 | special\_tray\_icon\_size | int | tray icon size in layout px | `36` |
-| special\_tray\_autohide | bool | hide until the pointer touches the tray edge | `false` |
+| special\_tray\_autohide | bool | hide until the pointer touches the tray edge | `true` |
 | special\_workspaces | string | seeds the persistent tray roster once | `special` |
 | special\_tray\_auto\_name | string | name on +: `off`, `category`, or `app` | `off` |
 | special\_tray\_width | int | card width in layout px | `300` |
