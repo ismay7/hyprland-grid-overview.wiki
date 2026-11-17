@@ -9,5 +9,4 @@
     *   [Scratchpad tray](Scratchpad-tray)
     *   [Multi-monitor](Multi-monitor)
     *   [Per-monitor configuration](Per-monitor-configuration)
-    *   [ALT + Tab overview](ALT-Tab-overview)
     *   [Wallpaper layers](Wallpaper-layers)
